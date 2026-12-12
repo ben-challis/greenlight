@@ -84,7 +84,7 @@ jobs:
 
       - name: "Validate Renovate configuration"
         if: "steps.renovate_inputs.outputs.unchanged != 'true'"
-        run: "npx --yes --package renovate@45.3.2 -- renovate-config-validator --strict"
+        run: "npx --yes --package renovate@45.30.6 -- renovate-config-validator --strict"
 
   zizmor:
     name: "GitHub Actions security"
